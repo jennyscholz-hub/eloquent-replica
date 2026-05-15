@@ -136,7 +136,7 @@ export function Dashboard() {
 
 function Th({ children, align }: { children: React.ReactNode; align?: "right" }) {
   return (
-    <th className={`px-6 py-4 font-medium text-sm ${align === "right" ? "text-right" : ""}`}>
+    <th className={`px-6 py-4 font-bold text-sm ${align === "right" ? "text-right" : ""}`}>
       {children}
     </th>
   );
